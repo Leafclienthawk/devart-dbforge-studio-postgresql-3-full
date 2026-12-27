@@ -62,3 +62,4 @@ Turn on autocommit off in the editor settings on day one and get used to explici
 DbForge Studio for PostgreSQL is a commercial product of Devart. Windows is a trademark of Microsoft Corporation. The opinions above reflect one user's workflow and are not a statement of vendor policy.
 
 <!-- m:ae4186e8c5 -->
+
